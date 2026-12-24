@@ -1,50 +1,119 @@
-<!doctype html><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><style>body{margin:0}[hidden]{display:none!important}</style>
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
 <title>Ashish Kumar Gupta portfolio</title>
-<meta name="claude:search" content="Portfolio of Ashish Kumar Gupta, a Java backend developer. Shows work history, project case studies with detailed overviews, contributions, workflows and tools for each project.">
+<meta name="claude:search" content="Portfolio of Ashish Kumar Gupta, a Java backend developer. Dark hero, experience timeline, seven project case studies with workflows and technologies, skills and education.">
 <meta name="claude:viewport-fit-sides" content="cover">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&family=Archivo:wght@600;800&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=IBM+Plex+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap">
 <style>
-/* single column: intro, profile, experience, project case studies, skills, education */
-:root{--bg:#f4f7f8;--card:#fff;--fg:#14232b;--mut:#52666f;--line:#d3dee2;--acc:#0b6e75;--on:#fff;--ok:#1d7a43;--bad:#b3362b;
---h:'Archivo',system-ui,sans-serif;--b:'IBM Plex Sans',system-ui,sans-serif;--m:'IBM Plex Mono',ui-monospace,monospace}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0e171b;--card:#162329;--fg:#e4eef1;--mut:#9bb0b8;--line:#2a3d45;--acc:#4fc3c9;--on:#08191b;--ok:#5ccb88;--bad:#f28a7e;color-scheme:dark}}
-:root[data-theme="dark"]{--bg:#0e171b;--card:#162329;--fg:#e4eef1;--mut:#9bb0b8;--line:#2a3d45;--acc:#4fc3c9;--on:#08191b;--ok:#5ccb88;--bad:#f28a7e;color-scheme:dark}
+/* hero: dark navy band with name, stats and a stack diagram. Then timeline, project grid, skills. */
+:root{--bg:#f4f6fa;--card:#fff;--fg:#0f1a2e;--mut:#56637a;--line:#dde3ee;--acc:#0a7c84;--acc2:#e08a00;--on:#fff;
+--c1:#0a7c84;--c2:#6a4fd1;--c3:#d6406a;--c4:#c27a00;
+--hero1:#0a1730;--hero2:#0b4250;--hfg:#eef4fb;--hmut:#a9bad0;--hacc:#ffc247;
+--h:'Bricolage Grotesque',system-ui,sans-serif;--b:'IBM Plex Sans',system-ui,sans-serif;--m:'JetBrains Mono',ui-monospace,monospace}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0a111f;--card:#111b2e;--fg:#e8eef8;--mut:#93a3bd;--line:#22304a;--acc:#3fd3cc;--acc2:#ffc247;--on:#06201f;--c1:#3fd3cc;--c2:#a99bff;--c3:#ff7f9f;--c4:#ffc247;--hero1:#060c19;--hero2:#08333d;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0a111f;--card:#111b2e;--fg:#e8eef8;--mut:#93a3bd;--line:#22304a;--acc:#3fd3cc;--acc2:#ffc247;--on:#06201f;--c1:#3fd3cc;--c2:#a99bff;--c3:#ff7f9f;--c4:#ffc247;--hero1:#060c19;--hero2:#08333d;color-scheme:dark}
 *{box-sizing:border-box}
-body{background:var(--bg);color:var(--fg);font:16px/1.6 var(--b)}
-main{max-width:880px;margin:auto;padding-block:40px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
-h1,h2,h3{font-family:var(--h);line-height:1.15;margin:0;text-wrap:balance}
-h1{font-size:clamp(2rem,7vw,3.4rem);font-weight:800}
-h2{font-size:1.5rem;margin:56px 0 16px}
-h3{font-size:1.05rem}
+body{background:var(--bg);color:var(--fg);font:16px/1.65 var(--b)}
+h1,h2,h3,h4{font-family:var(--h);margin:0;line-height:1.15;text-wrap:balance}
 a{color:var(--acc)}
-.role{font-family:var(--m);color:var(--acc);margin:8px 0 16px}
-.mut{color:var(--mut)}
-.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
-.card{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:20px;margin-bottom:14px;min-width:0}
-button{font:inherit;color:var(--fg);background:var(--card);border:1px solid var(--line);border-radius:6px;padding:4px 10px;cursor:pointer}
-:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
-.m{font-family:var(--m);font-size:.85rem}
-h4{font-family:var(--h);margin:16px 0 4px;font-size:.95rem}
-ul,ol{padding-left:20px;margin:6px 0}
-.tag{font-family:var(--m);font-size:.8rem;border:1px solid var(--line);border-radius:4px;padding:2px 8px}
-.flow{color:var(--acc)}
-nav a{margin-right:14px}
-dt{font-weight:600;margin-top:10px}dd{margin:0}
+.w{max-width:1040px;margin:auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.hero{margin-top:calc(-1 * env(safe-area-inset-top,0px));padding-top:calc(env(safe-area-inset-top,0px) + 56px);padding-bottom:56px;background:radial-gradient(900px 400px at 85% 0,#1b7f8c55,transparent 70%),linear-gradient(160deg,var(--hero1),var(--hero2));color:var(--hfg)}
+.hg{display:grid;grid-template-columns:1.25fr 1fr;gap:40px;align-items:center}
+.hg>*{min-width:0}
+.kick{font-family:var(--m);font-size:.85rem;color:var(--hacc);letter-spacing:.08em;text-transform:uppercase;margin:0 0 14px}
+h1{font-size:clamp(2.6rem,8vw,5rem);font-weight:800;letter-spacing:-.02em}
+h1 span{color:var(--hacc)}
+.lead{color:var(--hmut);max-width:52ch;margin:18px 0 24px;font-size:1.05rem}
+.btns{display:flex;flex-wrap:wrap;gap:10px}
+.btn{font:600 .95rem var(--b);padding:11px 18px;border-radius:8px;border:1.5px solid #ffffff55;background:transparent;color:var(--hfg);text-decoration:none;cursor:pointer}
+.btn.p{background:var(--hacc);border-color:var(--hacc);color:#1b1300}
+.btn:hover{transform:translateY(-2px)}
+.btn{transition:transform .15s}
+.mail{font-family:var(--m);font-size:.85rem;color:var(--hmut);margin:16px 0 0;overflow-wrap:anywhere}
+.stack{background:#ffffff0d;border:1px solid #ffffff2a;border-radius:14px;padding:18px}
+.stack .t{font-family:var(--m);font-size:.75rem;color:var(--hmut);text-transform:uppercase;letter-spacing:.08em;margin:0 0 12px}
+.layer{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;align-items:center;background:#ffffff12;border:1px solid #ffffff22;border-radius:8px;padding:10px 14px;margin-top:8px}
+.layer b{font-family:var(--h);font-size:.98rem}
+.layer span{font-family:var(--m);font-size:.75rem;color:var(--hmut)}
+.layer.core{background:var(--hacc);border-color:var(--hacc);color:#1b1300}
+.layer.core span{color:#3a2a00}
+.arrow{text-align:center;color:var(--hacc);line-height:1;margin-top:6px;font-size:.9rem}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:40px}
+.stat{border-top:2px solid #ffffff33;padding-top:12px}
+.stat b{display:block;font-family:var(--h);font-size:2.2rem;line-height:1;color:var(--hacc)}
+.stat span{font-size:.85rem;color:var(--hmut)}
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--card);border-bottom:1px solid var(--line)}
+nav .w{display:flex;gap:6px;overflow-x:auto;padding-block:10px}
+nav a{font:500 .9rem var(--b);color:var(--fg);text-decoration:none;padding:6px 14px;border-radius:99px;white-space:nowrap}
+nav a:hover{background:var(--bg);color:var(--acc)}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--card)}
+section{padding-block:56px 8px}
+h2{font-size:clamp(1.7rem,4vw,2.3rem);font-weight:800;letter-spacing:-.01em;margin-bottom:8px}
+.sub{color:var(--mut);margin:0 0 28px;max-width:60ch}
+.about{font-size:1.1rem;max-width:70ch}
+.tl{list-style:none;margin:28px 0 0;padding:0 0 0 28px;border-left:2px solid var(--line)}
+.tl li{position:relative;padding-bottom:30px}
+.tl .dot{position:absolute;left:-37px;top:6px;width:16px;height:16px;border-radius:50%;background:var(--cc);border:3px solid var(--bg)}
+.tl li.c1,.pc.c1,.chip.c1{--cc:var(--c1)}.tl li.c2,.pc.c2,.chip.c2{--cc:var(--c2)}.tl li.c3,.pc.c3,.chip.c3{--cc:var(--c3)}.tl li.c4,.pc.c4,.chip.c4{--cc:var(--c4)}
+.when{font-family:var(--m);font-size:.82rem;color:var(--cc)}
+.tl h3{font-size:1.25rem;margin:4px 0 2px}
+.tl p{margin:2px 0}.org{font-weight:600}.note{color:var(--mut);font-size:.9rem}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.pc{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px;min-width:0;transition:transform .2s,box-shadow .2s}
+.pc:hover{transform:translateY(-4px);box-shadow:0 14px 30px #0a173026}
+.pc.wide{grid-column:1/-1}
+.pc.wide .cols{columns:2;column-gap:32px}
+.chip{display:inline-flex;align-items:center;gap:8px;font:500 .78rem var(--m);color:var(--cc);background:color-mix(in srgb,var(--cc) 14%,transparent);padding:3px 10px;border-radius:99px}
+.chip i{width:7px;height:7px;border-radius:50%;background:var(--cc)}
+.pc h3{font-size:1.3rem;margin:12px 0 2px}
+.meta{font-family:var(--m);font-size:.8rem;color:var(--mut);margin:0 0 10px}
+.pc p{margin:0 0 6px}
+.pc h4{font-size:.8rem;font-family:var(--m);font-weight:500;text-transform:uppercase;letter-spacing:.08em;color:var(--mut);margin:16px 0 4px}
+.pc ul{margin:0;padding-left:18px}.pc li{margin:3px 0}
+.flow{list-style:none;margin:6px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:6px 4px;align-items:center}
+.flow li{font-size:.82rem;background:var(--bg);border:1px solid var(--line);border-radius:6px;padding:3px 10px;margin:0}
+.flow li:not(:last-child)::after{content:"→";color:var(--cc);margin-left:10px;font-weight:700}
+.tech{display:grid;grid-template-columns:max-content 1fr;gap:3px 14px;margin:0;font-size:.9rem}
+.tech dt{font-weight:600}.tech dd{margin:0;color:var(--mut)}
+.sgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px}
+.sg{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;min-width:0}
+.sg h3{font-size:1rem;margin-bottom:12px}
+.sg div{display:flex;flex-wrap:wrap;gap:6px}
+.sg span{font:500 .82rem var(--m);padding:4px 10px;border-radius:6px;color:var(--cc);background:color-mix(in srgb,var(--cc) 13%,transparent)}
+.sg.s1{--cc:var(--c1)}.sg.s2{--cc:var(--c2)}.sg.s3{--cc:var(--c3)}.sg.s4{--cc:var(--c4)}
+.edu{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
+.edu div{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px}
+.edu b{font-family:var(--h);font-size:1.15rem;display:block}
+.edu span{color:var(--mut)}
+footer{margin-top:64px;padding-block:32px;border-top:1px solid var(--line);color:var(--mut);font-size:.9rem;text-align:center}
+:focus-visible{outline:2px solid var(--acc2);outline-offset:2px}
+@media (max-width:820px){.hg{grid-template-columns:1fr}.stats{grid-template-columns:1fr 1fr}.grid{grid-template-columns:1fr}.pc.wide .cols{columns:1}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
 </style>
-<main>
-<h1>Ashish Kumar Gupta</h1>
-<p class="role">Java backend developer · Spring Boot · REST APIs · New Delhi</p>
-<p>I build enterprise web applications for government, healthcare and research organisations, from database and REST API through to the screens people use. My work covers reporting, approval workflows, authentication, grievance and ticketing systems, clinical data management and server monitoring.</p>
-<div class="row m"><span>ak149649@gmail.com</span><button data-copy="ashishk6087@gmail.com">Copy email</button><a href="https://www.linkedin.com/in/aashish-gupta-11a0381b2">LinkedIn</a></div>
-
-<nav class="m" style="margin-top:16px"><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#education">Education</a></nav>
-<h2>Profile</h2><p>Java backend developer with 4.7+ years of experience designing, developing and maintaining enterprise web applications with Java, Spring Boot, Hibernate/JPA and RESTful APIs. Experienced in end-to-end web development, third-party authentication integration, role-based access control, and automated reporting and workflow systems. Comfortable with application deployment, troubleshooting, performance improvement and system integration across the development lifecycle.</p>
-<h2 id="experience">Experience</h2><div class="card"><h3>Software Developer, Telecom Regulatory Authority of India (TRAI), New Delhi</h3><p class="mut m">Feb 2026 to present · Through NISG and NIELIT</p><p>Building and integrating APIs, web modules, reporting, authentication and monitoring for telecom regulatory applications.</p></div><div class="card"><h3>Software Developer, Clupea India Private Limited, Gurugram</h3><p class="mut m">Sep 2024 to May 2025 ·</p><p>Added features and fixed bugs in the MediLake clinical data platform, across frontend and backend.</p></div><div class="card"><h3>Software Developer, All India Institute of Medical Sciences (AIIMS), New Delhi</h3><p class="mut m">Feb 2024 to Aug 2024 · Through Velocis Systems Pvt. Ltd.</p><p>Built REST APIs and responsive screens for a ticket management system and managed its deployment.</p></div><div class="card"><h3>Software Developer, Council of Scientific &amp; Industrial Research (CSIR), New Delhi</h3><p class="mut m">Aug 2021 to Feb 2024 · Through third-party vendors</p><p>Developed web solutions that automated grievance, support and award processes and centralised access.</p></div><h2 id="projects">Projects</h2><article class="card"><h3>PMR reporting module</h3><p class="mut m">TRAI · 2026</p><p>Reporting added to the existing PMR portal, turning data already uploaded there into reports users can view and download.</p><h4>What I did</h4><ul><li>Developed multiple monthly and consolidated report modules</li><li>Added Excel export and download</li><li>Integrated the module into the Struts-based application with Single Sign-On</li><li>Fixed VVPA report bugs and improved reliability and data accuracy</li></ul><h4>Workflow</h4><p class="m flow">Data uploaded to PMR portal → Monthly or consolidated report → Excel download</p><h4>Technologies</h4><dl><dt>Backend</dt><dd>Java, Spring Boot, Struts</dd><dt>Data and access</dt><dd>PostgreSQL, SSO</dd></dl></article><article class="card"><h3>JCOR: 1600/1601 number management portal</h3><p class="mut m">TRAI · 2026</p><p>A portal for managing number submissions by regulators and Principal Entities, with validation and acknowledgement.</p><h4>Submission</h4><ul><li>Form-based entry and bulk Excel upload for 1600 and 1601 numbers</li></ul><h4>Validation and approval</h4><ul><li>API-based verification of 1601 numbers against TSP data</li><li>Multiple user roles, including regulator-level verification, validation and acknowledgement</li></ul><h4>Workflow</h4><p class="m flow">Submit by form or Excel → Validate (TSP check for 1601) → Regulator review → Acknowledgement</p><h4>Technologies</h4><dl><dt>Backend</dt><dd>Java, Spring Boot, REST APIs</dd><dt>Data and access</dt><dd>PostgreSQL, role-based access control</dd></dl></article><article class="card"><h3>Server monitoring application</h3><p class="mut m">TRAI · 2026</p><p>An application that keeps track of server health and tells the right people when something needs attention.</p><h4>What I did</h4><ul><li>Monitoring of CPU, RAM, network activity and TCP connections</li><li>Automated notifications and alerts for server issues</li><li>User and server assignment, so people see the servers assigned to them</li></ul><h4>Workflow</h4><p class="m flow">Assign servers → Monitor readings → Detect issue → Notify</p><h4>Technologies</h4><dl><dt>Backend</dt><dd>Java, Spring Boot</dd></dl></article><article class="card"><h3>Authentication and security integration</h3><p class="mut m">TRAI · 2026</p><p>Sign-in improvements across existing TRAI applications.</p><h4>What I did</h4><ul><li>Integrated Parichay-based authentication into the PMR portal</li><li>Implemented OTP-based authentication across multiple applications</li><li>Applied centralised authentication and role-based access control</li></ul><h4>Technologies</h4><dl><dt>Methods</dt><dd>Parichay, SSO, OTP, role-based access control</dd></dl></article><article class="card"><h3>MediLake: clinical data management</h3><p class="mut m">Clupea India · 2024 to 2025</p><p>A platform for managing clinical data for contract research organisations, hospitals and healthcare institutions.</p><h4>What I did</h4><ul><li>Implemented digital patient record entry using Case Report Forms (CRFs)</li><li>Built dataset import and export in Excel format</li><li>Enhanced core modules, added features and fixed bugs with frontend and backend teams</li></ul><h4>Workflow</h4><p class="m flow">Case Report Form entry → Patient records → Dataset import and export</p><h4>Technologies</h4><dl><dt>Backend</dt><dd>Java 8, Spring Boot, REST APIs</dd><dt>Frontend</dt><dd>JavaScript, jQuery, HTML5, CSS, Bootstrap, AJAX, Thymeleaf</dd><dt>Database</dt><dd>MySQL</dd><dt>Tools</dt><dd>Git, Monday.com</dd></dl></article><article class="card"><h3>Ticket management system</h3><p class="mut m">AIIMS · 2024</p><p>A grievance redressal system for tracking and resolving staff complaints.</p><h4>What I did</h4><ul><li>Automatic ticket routing by department, with real-time notifications</li><li>Admin panel to configure departments and helpdesks</li><li>Staff and admin screens</li><li>Client-side and server-side validation</li><li>Deployment and maintenance on Apache Tomcat</li></ul><h4>Workflow</h4><p class="m flow">Staff raises ticket → Routed to department → Tracked → Resolved</p><h4>Technologies</h4><dl><dt>Backend</dt><dd>Java, Spring Boot</dd><dt>Frontend</dt><dd>HTML, CSS, Thymeleaf, JavaScript, jQuery</dd><dt>Database</dt><dd>PostgreSQL</dd><dt>Server and testing</dt><dd>Apache Tomcat, Postman</dd></dl></article><article class="card"><h3>CSIR IT systems and workflow automation</h3><p class="mut m">CSIR · 2021 to 2024</p><p>Development and modernisation of internal systems across CSIR headquarters, focused on automation, user interaction and integration.</p><h4>CSIR ITAPPS</h4><ul><li>A dynamic support system where labs create and manage their own topics</li><li>Unified multiple CSIR support platforms into one portal</li></ul><h4>HRDG grievance redressal portal</h4><ul><li>Tracking of grievances submitted by CSIR research fellows, improving response time and transparency</li></ul><h4>CSIR Technology Award</h4><ul><li>Multi-screen application and evaluation workflow with automated status tracking</li></ul><h4>Innovation Award for School Children</h4><ul><li>Entry submission for student innovations and a simpler judging workflow</li></ul><h4>Legal case management</h4><ul><li>Workflow automation</li></ul><h4>Technologies</h4><dl><dt>Backend</dt><dd>Java, Spring Boot</dd><dt>Frontend</dt><dd>HTML5, CSS3, JavaScript, jQuery, Thymeleaf</dd><dt>Database</dt><dd>MySQL, PostgreSQL</dd><dt>Tools</dt><dd>CKEditor, Apache Server, Eclipse</dd></dl></article><h2 id="skills">Skills</h2><div class="card"><dl><dt>Languages</dt><dd>Java 8/17/21, SQL, JavaScript</dd><dt>Backend</dt><dd>Spring Boot, Spring MVC, Hibernate, JPA, Struts, REST APIs, OOP</dd><dt>Frontend</dt><dd>HTML5, CSS3, Bootstrap, jQuery, AJAX, Thymeleaf</dd><dt>Databases</dt><dd>PostgreSQL, MySQL</dd><dt>Security and integration</dt><dd>SSO, Parichay, OTP, role-based access control, API integration</dd><dt>Deployment and tools</dt><dd>Apache Tomcat, Apache Server, GCP, Git, Maven, Postman, Eclipse</dd><dt>Way of working</dt><dd>Agile</dd></dl></div>
-<h2 id="education">Education</h2>
-<p>MCA, IGNOU, 2020<br>BCA, IGNOU, 2018</p>
-<p class="mut">Languages: English, Hindi</p>
+<header class="hero"><div class="w"><div class="hg"><div>
+<p class="kick">Java backend developer · New Delhi</p>
+<h1>Ashish Kumar <span>Gupta</span></h1>
+<p class="lead">I build enterprise web applications for government, healthcare and research organisations, from the database and REST API to the screens people use. Reporting, approval workflows, authentication, ticketing, clinical data and server monitoring.</p>
+<div class="btns"><a class="btn p" href="#projects">See my projects</a><a class="btn" href="https://www.linkedin.com/in/aashish-gupta-11a0381b2">LinkedIn</a><button class="btn" id="cp" data-copy="ashishk6087@gmail.com">Copy email</button></div>
+<p class="mail">ashishk6087@gmail.com</p></div>
+<div class="stack" aria-label="Typical application stack"><p class="t">How I usually build</p>
+<div class="layer"><b>Screens</b><span>Thymeleaf · jQuery · Bootstrap</span></div><div class="arrow">↓</div>
+<div class="layer core"><b>Spring Boot REST APIs</b><span>validation · roles</span></div><div class="arrow">↓</div>
+<div class="layer"><b>Sign-in</b><span>SSO · OTP · Parichay</span></div><div class="arrow">↓</div>
+<div class="layer"><b>Data</b><span>PostgreSQL · MySQL</span></div><div class="arrow">↓</div>
+<div class="layer"><b>Deploy</b><span>Apache Tomcat · GCP</span></div></div></div>
+<div class="stats"><div class="stat"><b>4.7+</b><span>years of experience</span></div><div class="stat"><b>4</b><span>organisations</span></div><div class="stat"><b>7</b><span>projects below</span></div><div class="stat"><b>8·17·21</b><span>Java versions</span></div></div></div></header>
+<nav><div class="w"><a href="#about">About</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#education">Education</a></div></nav>
+<main class="w">
+<section id="about"><h2>About</h2><p class="about">Java backend developer with 4.7+ years of experience designing, developing and maintaining enterprise web applications with Java, Spring Boot, Hibernate/JPA and RESTful APIs. I work end to end, integrate third-party authentication, implement role-based access control and build automated reporting and workflow systems. I am comfortable with deployment, troubleshooting, performance improvement and system integration across the development lifecycle.</p></section>
+<section id="experience"><h2>Experience</h2><ol class="tl"><li class="c1"><span class="dot"></span><div class="when">Feb 2026 to present</div><h3>Software Developer</h3><p class="org">Telecom Regulatory Authority of India, New Delhi</p><p class="note">Through NISG and NIELIT</p><p>Building and integrating APIs, web modules, reporting, authentication and monitoring for telecom regulatory applications.</p></li><li class="c2"><span class="dot"></span><div class="when">Sep 2024 to May 2025</div><h3>Software Developer</h3><p class="org">Clupea India Private Limited, Gurugram</p><p class="note"></p><p>Added features and fixed bugs in the MediLake clinical data platform, across frontend and backend.</p></li><li class="c3"><span class="dot"></span><div class="when">Feb 2024 to Aug 2024</div><h3>Software Developer</h3><p class="org">All India Institute of Medical Sciences, New Delhi</p><p class="note">Through Velocis Systems Pvt. Ltd.</p><p>Built REST APIs and responsive screens for a ticket management system and managed its deployment.</p></li><li class="c4"><span class="dot"></span><div class="when">Aug 2021 to Feb 2024</div><h3>Software Developer</h3><p class="org">Council of Scientific &amp; Industrial Research, New Delhi</p><p class="note">Through third-party vendors</p><p>Developed web solutions that automated grievance, support and award processes and centralised access.</p></li></ol></section>
+<section id="projects"><h2>Projects</h2><p class="sub">What each system does, what I built, how work flows through it and the tools used.</p><div class="grid"><article class="pc c1"><div class="chip c1"><i></i>TRAI</div><h3>PMR reporting module</h3><p class="meta">TRAI · 2026</p><p>Reporting added to the existing PMR portal, turning data already uploaded there into reports users can view and download.</p><h4>What I did</h4><ul><li>Developed multiple monthly and consolidated report modules</li><li>Added Excel export and download</li><li>Integrated the module into the Struts-based application with Single Sign-On</li><li>Fixed VVPA report bugs and improved reliability and data accuracy</li></ul><h4>Workflow</h4><ol class="flow"><li>Data uploaded to PMR</li><li>Monthly or consolidated report</li><li>Excel download</li></ol><h4>Technologies</h4><dl class="tech"><dt>Backend</dt><dd>Java, Spring Boot, Struts</dd><dt>Data and access</dt><dd>PostgreSQL, SSO</dd></dl></article><article class="pc c1"><div class="chip c1"><i></i>TRAI</div><h3>JCOR: 1600/1601 number management portal</h3><p class="meta">TRAI · 2026</p><p>A portal for managing number submissions by regulators and Principal Entities, with validation and acknowledgement.</p><h4>Submission</h4><ul><li>Form-based entry and bulk Excel upload for 1600 and 1601 numbers</li></ul><h4>Validation and approval</h4><ul><li>API-based verification of 1600 numbers against TSP data</li><li>Multiple user roles, including regulator-level verification, validation and acknowledgement</li></ul><h4>Workflow</h4><ol class="flow"><li>Submit by form or Excel</li><li>Validate (TSP check for 1600)</li><li>Regulator review</li><li>Acknowledgement</li></ol><h4>Technologies</h4><dl class="tech"><dt>Backend</dt><dd>Java, Spring Boot, REST APIs</dd><dt>Data and access</dt><dd>PostgreSQL, role-based access control</dd></dl></article><article class="pc c1"><div class="chip c1"><i></i>TRAI</div><h3>Server monitoring application</h3><p class="meta">TRAI · 2026</p><p>An application that keeps track of server health and tells the right people when something needs attention.</p><h4>What I did</h4><ul><li>Monitoring of CPU, RAM, network activity and TCP connections</li><li>Automated notifications and alerts for server issues</li><li>User and server assignment, so people see the servers assigned to them</li></ul><h4>Workflow</h4><ol class="flow"><li>Assign servers</li><li>Monitor readings</li><li>Detect issue</li><li>Notify</li></ol><h4>Technologies</h4><dl class="tech"><dt>Backend</dt><dd>Java, Spring Boot</dd></dl></article><article class="pc c1"><div class="chip c1"><i></i>TRAI</div><h3>Authentication and security integration</h3><p class="meta">TRAI · 2026</p><p>Sign-in improvements across existing TRAI applications.</p><h4>What I did</h4><ul><li>Integrated Parichay-based authentication into the PMR portal</li><li>Implemented OTP-based authentication across multiple applications</li><li>Applied centralised authentication and role-based access control</li></ul><h4>Technologies</h4><dl class="tech"><dt>Methods</dt><dd>Parichay, SSO, OTP, role-based access control</dd></dl></article><article class="pc c2"><div class="chip c2"><i></i>Clupea</div><h3>MediLake: clinical data management</h3><p class="meta">Clupea India · 2024 to 2025</p><p>A platform for managing clinical data for contract research organisations, hospitals and healthcare institutions.</p><h4>What I did</h4><ul><li>Implemented digital patient record entry using Case Report Forms (CRFs)</li><li>Built dataset import and export in Excel format</li><li>Enhanced core modules, added features and fixed bugs with frontend and backend teams</li></ul><h4>Workflow</h4><ol class="flow"><li>Case Report Form entry</li><li>Patient records</li><li>Dataset import and export</li></ol><h4>Technologies</h4><dl class="tech"><dt>Backend</dt><dd>Java 8, Spring Boot, REST APIs</dd><dt>Frontend</dt><dd>JavaScript, jQuery, HTML5, CSS, Bootstrap, AJAX, Thymeleaf</dd><dt>Database</dt><dd>MySQL</dd><dt>Tools</dt><dd>Git, Monday.com</dd></dl></article><article class="pc c3"><div class="chip c3"><i></i>AIIMS</div><h3>Ticket management system</h3><p class="meta">AIIMS · 2024</p><p>A grievance redressal system for tracking and resolving staff complaints.</p><h4>What I did</h4><ul><li>Automatic ticket routing by department, with real-time notifications</li><li>Admin panel to configure departments and helpdesks</li><li>Staff and admin screens</li><li>Client-side and server-side validation</li><li>Deployment and maintenance on Apache Tomcat</li></ul><h4>Workflow</h4><ol class="flow"><li>Staff raises ticket</li><li>Routed to department</li><li>Tracked</li><li>Resolved</li></ol><h4>Technologies</h4><dl class="tech"><dt>Backend</dt><dd>Java, Spring Boot</dd><dt>Frontend</dt><dd>HTML, CSS, Thymeleaf, JavaScript, jQuery</dd><dt>Database</dt><dd>PostgreSQL</dd><dt>Server and testing</dt><dd>Apache Tomcat, Postman</dd></dl></article><article class="pc c4 wide"><div class="chip c4"><i></i>CSIR</div><h3>CSIR IT systems and workflow automation</h3><p class="meta">CSIR · 2021 to 2024</p><p>Development and modernisation of internal systems across CSIR headquarters, focused on automation, user interaction and integration.</p><h4>CSIR ITAPPS</h4><ul><li>A dynamic support system where labs create and manage their own topics</li><li>Unified multiple CSIR support platforms into one portal</li></ul><h4>HRDG grievance redressal portal</h4><ul><li>Tracking of grievances submitted by CSIR research fellows, improving response time and transparency</li></ul><h4>CSIR Technology Award</h4><ul><li>Multi-screen application and evaluation workflow with automated status tracking</li></ul><h4>Innovation Award for School Children</h4><ul><li>Entry submission for student innovations and a simpler judging workflow</li></ul><h4>Legal case management</h4><ul><li>Workflow automation</li></ul><h4>Technologies</h4><dl class="tech"><dt>Backend</dt><dd>Java, Spring Boot</dd><dt>Frontend</dt><dd>HTML5, CSS3, JavaScript, jQuery, Thymeleaf</dd><dt>Database</dt><dd>MySQL, PostgreSQL</dd><dt>Tools</dt><dd>CKEditor, Apache Server, Eclipse</dd></dl></article></div></section>
+<section id="skills"><h2>Skills</h2><div class="sgrid"><div class="sg s1"><h3>Languages</h3><div><span>Java 8/17/21</span><span>SQL</span><span>JavaScript</span></div></div><div class="sg s2"><h3>Backend</h3><div><span>Spring Boot</span><span>Spring MVC</span><span>Hibernate</span><span>JPA</span><span>Struts</span><span>REST APIs</span><span>OOP</span></div></div><div class="sg s3"><h3>Frontend</h3><div><span>HTML5</span><span>CSS3</span><span>Bootstrap</span><span>jQuery</span><span>AJAX</span><span>Thymeleaf</span></div></div><div class="sg s4"><h3>Databases</h3><div><span>PostgreSQL</span><span>MySQL</span></div></div><div class="sg s1"><h3>Security and integration</h3><div><span>SSO</span><span>Parichay</span><span>OTP</span><span>Role-based access control</span><span>API integration</span></div></div><div class="sg s2"><h3>Deployment and tools</h3><div><span>Apache Tomcat</span><span>Apache Server</span><span>GCP</span><span>Git</span><span>Maven</span><span>Postman</span><span>Eclipse</span></div></div><div class="sg s3"><h3>Way of working</h3><div><span>Agile</span></div></div></div></section>
+<section id="education"><h2>Education</h2><div class="edu"><div><b>Master of Computer Applications</b><span>IGNOU · 2020</span></div><div><b>Bachelor of Computer Applications</b><span>IGNOU · 2018</span></div></div><p class="sub" style="margin-top:20px">Languages: English, Hindi</p></section>
 </main>
+<footer>Ashish Kumar Gupta · Java backend developer · New Delhi</footer>
 <script>
-const c=document.querySelector('[data-copy]');
-c.onclick=()=>(navigator.clipboard?navigator.clipboard.writeText(c.dataset.copy):Promise.reject()).then(()=>c.textContent='Copied',()=>c.textContent='Select the text to copy');
+const c=document.getElementById('cp');
+c.onclick=()=>(navigator.clipboard?navigator.clipboard.writeText(c.dataset.copy):Promise.reject()).then(()=>c.textContent='Copied',()=>c.textContent='Select the email text');
 </script>
+
+</body></html>
